@@ -179,6 +179,15 @@ details.instalar{border-radius:16px}
 .acutis figcaption b{font-family:var(--display);letter-spacing:.06em}
 footer .verso{color:var(--ouro)}
 @media (min-width:560px){ h1{font-size:28px} }
+
+/* São Carlo Acutis: retrato colorido bem suave atrás do topo (como marca-d'água), com a cruz e o título por cima e a frase dele logo abaixo */
+header{position:relative;isolation:isolate;padding-top:120px}
+header::before{content:"";position:absolute;z-index:-1;left:50%;top:-30px;width:250px;height:360px;transform:translateX(-50%);background:url(carlo-cor.png) center top/contain no-repeat;opacity:.3;-webkit-mask-image:linear-gradient(#000 35%,transparent 88%);mask-image:linear-gradient(#000 35%,transparent 88%)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) header::before{opacity:.26}}
+:root[data-theme="dark"] header::before{opacity:.26}
+.frase{margin:16px auto 14px;max-width:19em;text-wrap:balance}
+.frase blockquote{margin:0;font-family:var(--italico);font-style:italic;font-weight:500;font-size:19px;line-height:1.3;color:var(--ink)}
+.frase figcaption{margin-top:4px;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
 </style>
 <!-- Contagem anônima de acessos (GoatCounter: sem cookies; só o dono vê os números) -->
 <script data-goatcounter="https://gdapps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -189,6 +198,7 @@ footer .verso{color:var(--ouro)}
     <div class="ornato" aria-hidden="true"><i></i><svg class="cruz" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M24 6v36M13 17h22"/></svg><i></i></div>
     <div class="eyebrow">Apps católicos</div>
     <h1>Para servir e para explicar a fé</h1>
+    <figure class="frase"><blockquote>“A Eucaristia é a minha autoestrada para o céu.”</blockquote><figcaption>São Carlo Acutis</figcaption></figure>
     <ul class="selos" aria-label="Como funcionam">
       <li>Gratuitos</li><li>Sem cadastro</li><li>Sem anúncios</li><li>Funcionam sem internet</li>
     </ul>
@@ -305,10 +315,6 @@ footer .verso{color:var(--ouro)}
     </div>
   </dialog>
 
-  <figure class="acutis">
-    <blockquote>“A Eucaristia é a minha autoestrada para o céu.”</blockquote>
-    <figcaption><b>São Carlo Acutis</b></figcaption>
-  </figure>
 
   <footer>
     <p class="verso">“Servi ao Senhor com alegria.”</p>
