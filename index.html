@@ -186,15 +186,13 @@ footer .verso{color:var(--ouro)}
 @media (min-width:560px){ h1{font-size:28px} }
 @media (max-width:420px){ .apps{gap:8px} .tile{padding:20px 6px 14px} .tile img{width:58px;height:58px;border-radius:15px} .tile b{font-size:13.5px;letter-spacing:.02em} .tile small{font-size:12px} .tile .mais{width:22px;height:22px;font-size:16px;top:6px;right:6px} }
 
-/* botão redondo do Liber Animae, fixo no canto de baixo */
-.abrir-liber{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:20;display:flex;flex-direction:column;align-items:center;gap:3px;
-  padding:0;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer}
-.abrir-liber img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 2px color-mix(in srgb,var(--ouro) 55%,transparent),0 6px 16px #0005}
-.abrir-liber span{font-size:11px;font-weight:700;letter-spacing:.03em;padding:2px 8px;border-radius:999px;
-  background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-.abrir-liber:active{transform:scale(.95)}
-.abrir-liber:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:12px}
-footer{padding-bottom:70px}
+/* botão redondo do Liber Animae, no canto direito logo abaixo dos dois apps */
+.abrir-liber{display:flex;align-items:center;gap:7px;margin:10px 2px 0 auto;padding:3px 12px 3px 3px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;box-shadow:var(--sombra)}
+.abrir-liber img{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 1.5px color-mix(in srgb,var(--ouro) 55%,transparent)}
+.abrir-liber span{font-size:12.5px;font-weight:700;letter-spacing:.03em}
+.abrir-liber:active{transform:scale(.96)}
+.abrir-liber:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
 
 /* São Carlo Acutis: retrato colorido bem suave atrás do topo (como marca-d'água), com a cruz e o título por cima e a frase dele logo abaixo */
 header{position:relative;isolation:isolate;padding-top:120px}
@@ -233,7 +231,7 @@ header::before{content:"";position:absolute;z-index:-1;left:50%;top:-30px;width:
         <b>Veritas in Caritate</b><small>Para explicar a fé</small>
       </button></li>
     </ul>
-    <!-- o caderno de oração fica num botão redondo e discreto, no canto de baixo -->
+    <!-- o caderno de oração fica num botão redondo e discreto, no canto, logo abaixo dos dois apps -->
     <button type="button" class="abrir-liber liber" data-abrir="b-liber" aria-haspopup="dialog" aria-label="Anotações: conhecer o Liber Animae, caderno de oração">
       <img src="liber-animae.png" alt="" width="52" height="52"><span>Anotações</span>
     </button>
