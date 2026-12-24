@@ -206,6 +206,9 @@ header::before{content:"";position:absolute;z-index:-1;left:50%;top:-30px;width:
 .frase figcaption{margin-top:4px;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
 /* ícone do altar do Praesto Sum: já tem a moldura dourada e os cantos arredondados */
 .praesto .tile img,.praesto .topo img{border-radius:0;box-shadow:none;filter:drop-shadow(0 4px 8px #0005)}
+/* Praesto Sum: o guia completo no Notion no lugar da lista */
+.guia-txt{margin:14px 0 10px;text-align:center;font-size:15px;color:var(--muted)}
+.btn.guia{margin-bottom:10px;background:transparent;border-color:var(--cor);color:var(--cor)}
 </style>
 <!-- Contagem anônima de acessos (GoatCounter: sem cookies; só o dono vê os números) -->
 <script data-goatcounter="https://gdapps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -248,16 +251,9 @@ header::before{content:"";position:absolute;z-index:-1;left:50%;top:-30px;width:
         <img src="praesto-sum.png" alt="" width="60" height="60">
         <div><h2 id="t-praesto">Praesto Sum</h2><p class="para">Para acólitos, coroinhas e quem prepara a Santa Missa</p></div>
       </div>
-      <ul>
-        <li>O dia litúrgico de hoje: cor, Glória, Creio e o santo do dia</li>
-        <li>As páginas do Missal para marcar as fitas, na ordem da Missa</li>
-        <li>Lista para preparar o altar e a credência</li>
-        <li>A procissão de entrada montada com a sua equipe</li>
-        <li>O que é cada objeto litúrgico, com desenhos</li>
-        <li>A Instrução Geral do Missal Romano (IGMR), número por número</li>
-        <li>O Ritual de Bênçãos: cada bênção com a página do livro e o roteiro, para o sacerdote</li>
-        <li>O PDF da Missa para baixar e imprimir: o roteiro do dia com a preparação do altar, o Missal, os Ministérios e a bênção</li>
-      </ul>
+      <p class="guia-txt">Todos os detalhes sobre o funcionamento do aplicativo você pode ver aqui, antes da instalação:</p>
+      <a class="btn guia" href="https://thundering-comet-aeb.notion.site/Guia-do-Praesto-Sum-440afd7c972a81588b39f30aec85b48b" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/></svg>Guia do Praesto Sum</a>
       <a class="btn pri" href="https://gd-root.github.io/praesto-summ/">Acessar o Praesto Sum
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
       <details class="instalar">
